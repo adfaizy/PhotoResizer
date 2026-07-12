@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Passport Photo Resizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>Passport Photo Resizer</h1>
+      <p class="subtitle">Add one or more photos — they are resized to passport specifications automatically.</p>
+    </header>
+
+    <section class="specs">
+      <div class="spec-card">
+        <span class="spec-label">Format</span>
+        <span class="spec-value">JPG / JPEG</span>
+      </div>
+      <div class="spec-card">
+        <span class="spec-label">File Size</span>
+        <span class="spec-value">10 – 25 KB</span>
+      </div>
+      <div class="spec-card">
+        <span class="spec-label">Resolution</span>
+        <span class="spec-value">600 × 800 px</span>
+      </div>
+    </section>
+
+    <section class="upload-zone" id="dropZone">
+      <input type="file" id="fileInput" accept="image/jpeg,image/jpg,image/png,image/webp,image/*" multiple hidden>
+      <div class="upload-content">
+        <svg class="upload-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 16V4m0 0L8 8m4-4 4 4M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2"/>
+        </svg>
+        <p class="upload-title">Drop photos here or click to browse</p>
+        <p class="upload-hint">JPG, PNG, WebP — single or multiple · Ctrl+O to open files</p>
+      </div>
+    </section>
+
+    <div class="actions" id="actionsBar" hidden>
+      <button type="button" class="btn btn-secondary" id="clearBtn">Clear All</button>
+      <button type="button" class="btn btn-primary" id="downloadAllBtn" disabled>Save All</button>
+    </div>
+
+    <section class="results" id="results"></section>
+  </div>
+
+  <script src="node_modules/jszip/dist/jszip.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

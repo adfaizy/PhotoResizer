@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Format, Standard Size &amp; Resolution Guide (BISE Pakistan Admission)</title>
+  <style>
+    :root {
+      --text: #1a1a2e;
+      --muted: #4a5568;
+      --border: #cbd5e0;
+      --bg: #ffffff;
+      --accent: #1e40af;
+      --accent-light: #dbeafe;
+      --highlight: #fef3c7;
+      --highlight-border: #f59e0b;
+      --bise: #065f46;
+      --bise-bg: #ecfdf5;
+      --bise-border: #10b981;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", Georgia, "Times New Roman", serif;
+      font-size: 11pt;
+      line-height: 1.55;
+      color: var(--text);
+      background: #f1f5f9;
+      padding: 1.5rem;
+    }
+
+    .page {
+      max-width: 210mm;
+      margin: 0 auto;
+      background: var(--bg);
+      padding: 14mm 16mm;
+      box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
+    }
+
+    header {
+      text-align: center;
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+
+    h1 {
+      font-size: 17pt;
+      color: var(--accent);
+      line-height: 1.3;
+      margin-bottom: 0.35rem;
+    }
+
+    .subtitle {
+      font-size: 10pt;
+      color: var(--muted);
+    }
+
+    h2 {
+      font-size: 12.5pt;
+      color: var(--accent);
+      margin: 1.25rem 0 0.6rem;
+      padding-bottom: 0.2rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h3 {
+      font-size: 10.5pt;
+      color: var(--text);
+      margin: 0.85rem 0 0.45rem;
+    }
+
+    p {
+      margin-bottom: 0.5rem;
+      color: var(--text);
+    }
+
+    .quick-ref {
+      background: var(--accent-light);
+      border: 2px solid var(--accent);
+      border-radius: 6px;
+      padding: 0.9rem 1.1rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .quick-ref h2 {
+      margin-top: 0;
+      border: none;
+      font-size: 11.5pt;
+      color: var(--accent);
+    }
+
+    .quick-ref-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      font-family: "Consolas", "Courier New", monospace;
+      font-size: 9.5pt;
+      line-height: 1.7;
+    }
+
+    .quick-ref-grid strong {
+      display: block;
+      font-family: "Segoe UI", sans-serif;
+      font-size: 10pt;
+      margin-bottom: 0.2rem;
+      color: var(--accent);
+    }
+
+    .bise-digital {
+      background: var(--bise-bg);
+      border: 2px solid var(--bise-border);
+      border-left: 6px solid var(--bise);
+      border-radius: 6px;
+      padding: 1rem 1.15rem;
+      margin: 0.75rem 0 1rem;
+    }
+
+    .bise-digital h2 {
+      margin-top: 0;
+      border: none;
+      color: var(--bise);
+      font-size: 12pt;
+    }
+
+    .bise-specs {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.5rem 1.5rem;
+      margin: 0.6rem 0;
+      font-size: 10.5pt;
+    }
+
+    .bise-specs dt {
+      font-weight: 700;
+      color: var(--bise);
+    }
+
+    .bise-specs dd {
+      margin: 0;
+    }
+
+    .bise-notes {
+      font-size: 10pt;
+      color: var(--muted);
+      margin-top: 0.5rem;
+      padding-top: 0.5rem;
+      border-top: 1px dashed var(--bise-border);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0.5rem 0 0.75rem;
+      font-size: 10pt;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 0.4rem 0.55rem;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: #edf2f7;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+
+    ul {
+      margin: 0.35rem 0 0.5rem 1.25rem;
+      font-size: 10pt;
+    }
+
+    li {
+      margin-bottom: 0.25rem;
+    }
+
+    .formula {
+      background: var(--highlight);
+      border: 1px solid var(--highlight-border);
+      border-radius: 4px;
+      padding: 0.5rem 0.75rem;
+      font-family: "Consolas", monospace;
+      font-size: 10pt;
+      margin: 0.5rem 0;
+    }
+
+    .note {
+      background: #fffbeb;
+      border-left: 4px solid #f59e0b;
+      padding: 0.55rem 0.75rem;
+      font-size: 9.5pt;
+      color: #78350f;
+      margin: 1rem 0 0;
+    }
+
+    .checklist td:first-child {
+      width: 2rem;
+      text-align: center;
+      font-size: 12pt;
+    }
+
+    .links a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .links a:hover {
+      text-decoration: underline;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    footer {
+      margin-top: 1.25rem;
+      padding-top: 0.6rem;
+      border-top: 1px solid var(--border);
+      font-size: 9pt;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media print {
+      body {
+        background: white;
+        padding: 0;
+      }
+
+      .page {
+        box-shadow: none;
+        padding: 10mm 12mm;
+        max-width: none;
+      }
+
+      h2 {
+        page-break-after: avoid;
+      }
+
+      table, .bise-digital, .quick-ref {
+        page-break-inside: avoid;
+      }
+
+      .links a {
+        color: var(--text);
+      }
+
+      .links a::after {
+        content: " (" attr(href) ")";
+        font-size: 8pt;
+        color: var(--muted);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .quick-ref-grid,
+      .bise-specs,
+      .two-col {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header>
+      <h1>Photo Format, Standard Size &amp; Resolution Guide</h1>
+      <p class="subtitle">General Standards &amp; BISE Pakistan Admission Requirements</p>
+    </header>
+
+    <section class="quick-ref">
+      <h2>Quick Reference Summary</h2>
+      <div class="quick-ref-grid">
+        <div>
+          <strong>DIGITAL UPLOAD</strong>
+          Format &nbsp;&nbsp;&nbsp;&nbsp;→ JPG / JPEG<br>
+          File Size &nbsp;→ 10 – 25 KB<br>
+          Resolution → 600 × 800 px<br>
+          Background → White
+        </div>
+        <div>
+          <strong>PHYSICAL FORM</strong>
+          Size &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;→ 35 × 45 mm<br>
+          Quantity &nbsp;&nbsp;→ 3 photos<br>
+          Background → White<br>
+          Attestation → Required
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>1. Photo Formats</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Format</th>
+            <th>Best For</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>JPEG / JPG</strong></td>
+            <td>Web, email, admissions, passports</td>
+            <td>Lossy compression; widely supported. <strong>BISE online upload requires JPG/JPEG only.</strong></td>
+          </tr>
+          <tr>
+            <td><strong>PNG</strong></td>
+            <td>Graphics, logos, screenshots</td>
+            <td>Lossless; supports transparency; larger file sizes than JPEG.</td>
+          </tr>
+          <tr>
+            <td><strong>GIF</strong></td>
+            <td>Simple animations, icons</td>
+            <td>Limited to 256 colors; not suitable for photos.</td>
+          </tr>
+          <tr>
+            <td><strong>WebP</strong></td>
+            <td>Modern websites</td>
+            <td>Good compression; not accepted for BISE uploads.</td>
+          </tr>
+          <tr>
+            <td><strong>HEIF / HEIC</strong></td>
+            <td>iPhone / modern mobile photos</td>
+            <td>Efficient storage; convert to JPG before official uploads.</td>
+          </tr>
+          <tr>
+            <td><strong>TIFF</strong></td>
+            <td>Professional printing, archiving</td>
+            <td>High quality; very large files; rarely used online.</td>
+          </tr>
+          <tr>
+            <td><strong>RAW</strong></td>
+            <td>Professional photography</td>
+            <td>Unprocessed sensor data; must be edited and exported to JPG.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>2. Standard Photo Sizes</h2>
+
+      <h3>Print Sizes</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Size Name</th>
+            <th>Dimensions</th>
+            <th>Common Use</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Wallet</td><td>2 × 3 in (51 × 76 mm)</td><td>Small prints, ID wallets</td></tr>
+          <tr><td>4 × 6</td><td>4 × 6 in (102 × 152 mm)</td><td>Standard photo print</td></tr>
+          <tr><td>5 × 7</td><td>5 × 7 in (127 × 178 mm)</td><td>Framed prints</td></tr>
+          <tr><td>8 × 10</td><td>8 × 10 in (203 × 254 mm)</td><td>Portraits, certificates</td></tr>
+          <tr><td>A4</td><td>8.27 × 11.69 in (210 × 297 mm)</td><td>Documents, posters</td></tr>
+          <tr><td>Poster</td><td>Various (e.g. 18 × 24 in)</td><td>Large displays</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Digital / Social Media Sizes</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Platform / Use</th>
+            <th>Dimensions (px)</th>
+            <th>Aspect Ratio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Profile Picture</td><td>400 × 400</td><td>1:1</td></tr>
+          <tr><td>HD</td><td>1280 × 720</td><td>16:9</td></tr>
+          <tr><td>Full HD</td><td>1920 × 1080</td><td>16:9</td></tr>
+          <tr><td>4K</td><td>3840 × 2160</td><td>16:9</td></tr>
+          <tr><td>Instagram Post</td><td>1080 × 1080</td><td>1:1</td></tr>
+          <tr><td>Instagram Story</td><td>1080 × 1920</td><td>9:16</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Pakistan Passport Size</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Measurement</th>
+            <th>Size</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Millimeters</td><td>35 mm × 45 mm</td></tr>
+          <tr><td>Centimeters</td><td>3.5 cm × 4.5 cm</td></tr>
+          <tr><td>Inches (approx.)</td><td>1.38 × 1.77 in</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>3. Photo Resolution Basics</h2>
+      <p><strong>Pixels</strong> — Tiny dots that make up a digital image. More pixels = more detail.</p>
+      <p><strong>Megapixels (MP)</strong> — Total pixels in millions (e.g. 12 MP = 12 million pixels).</p>
+      <p><strong>DPI / PPI</strong> — Dots (or pixels) per inch. Higher DPI = sharper print quality.</p>
+      <p><strong>Aspect Ratio</strong> — Width-to-height proportion (e.g. 3:4, 16:9).</p>
+
+      <div class="formula">Pixels = Inches × DPI &nbsp;&nbsp;|&nbsp;&nbsp; Example: 2 in × 300 DPI = 600 pixels</div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Use Case</th>
+            <th>Recommended DPI</th>
+            <th>Example Pixel Size</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Web / Screen display</td>
+            <td>72 – 150 DPI</td>
+            <td>Varies by screen size</td>
+          </tr>
+          <tr>
+            <td>Print quality</td>
+            <td>300 DPI</td>
+            <td>Depends on print dimensions</td>
+          </tr>
+          <tr>
+            <td>Passport photo at 300 DPI</td>
+            <td>300 DPI</td>
+            <td>~413 × 531 px (35 × 45 mm)</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="bise-digital">
+      <h2>4. BISE Pakistan — Digital Upload Requirements</h2>
+      <dl class="bise-specs">
+        <dt>FORMAT</dt>
+        <dd>JPG / JPEG</dd>
+        <dt>FILE SIZE</dt>
+        <dd>10 – 25 KB</dd>
+        <dt>RESOLUTION</dt>
+        <dd>600 × 800 pixels</dd>
+        <dt>BACKGROUND</dt>
+        <dd>Plain white</dd>
+      </dl>
+      <div class="bise-notes">
+        <strong>Additional requirements:</strong>
+        <ul>
+          <li>Photo must be recent and passport-size</li>
+          <li>Clear face, front-facing, neutral expression</li>
+          <li>No filters, shadows, or busy backgrounds</li>
+          <li>File must meet all size and format limits for online portal upload</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. BISE Pakistan — Physical Admission Form</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Requirement</th>
+            <th>Details</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Size</td><td>35 × 45 mm (passport size)</td></tr>
+          <tr><td>Quantity</td><td>3 recent photographs</td></tr>
+          <tr><td>Background</td><td>Plain white</td></tr>
+          <tr><td>Attestation</td><td>Must be duly attested by Principal / Headmaster / Headmistress</td></tr>
+          <tr><td>Appearance</td><td>Full color, front-facing, eyes open</td></tr>
+          <tr><td>Glasses</td><td>Usually not permitted (verify with your board)</td></tr>
+          <tr><td>Recency</td><td>Recent photo taken within the last 6 months</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>6. BISE Admission Checklist</h2>
+      <table class="checklist">
+        <thead>
+          <tr>
+            <th>✓</th>
+            <th>Item</th>
+            <th>Details</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>☐</td>
+            <td>Digital photo (online upload)</td>
+            <td>JPG/JPEG, 10–25 KB, 600×800 px, white background</td>
+          </tr>
+          <tr>
+            <td>☐</td>
+            <td>3 physical passport photos</td>
+            <td>35×45 mm, white background, recent</td>
+          </tr>
+          <tr>
+            <td>☐</td>
+            <td>Photo attestation</td>
+            <td>Attested by Principal / Headmaster / Headmistress</td>
+          </tr>
+          <tr>
+            <td>☐</td>
+            <td>CNIC / B-Form</td>
+            <td>Valid identity document copy</td>
+          </tr>
+          <tr>
+            <td>☐</td>
+            <td>DMC (Detailed Marks Certificate)</td>
+            <td>From previous board / school</td>
+          </tr>
+          <tr>
+            <td>☐</td>
+            <td>Fee challan</td>
+            <td>Admission fee paid and challan attached</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>7. BISE Board Official Websites</h2>
+      <table class="links">
+        <thead>
+          <tr>
+            <th>Board</th>
+            <th>Official Website</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>BISE Lahore</td>
+            <td><a href="https://www.biselahore.com" target="_blank" rel="noopener">www.biselahore.com</a></td>
+          </tr>
+          <tr>
+            <td>BISE Peshawar</td>
+            <td><a href="https://www.bisep.edu.pk" target="_blank" rel="noopener">www.bisep.edu.pk</a></td>
+          </tr>
+          <tr>
+            <td>BISE Karachi</td>
+            <td><a href="https://www.bsek.edu.pk" target="_blank" rel="noopener">www.bsek.edu.pk</a></td>
+          </tr>
+          <tr>
+            <td>BISE Multan</td>
+            <td><a href="https://www.bisemultan.edu.pk" target="_blank" rel="noopener">www.bisemultan.edu.pk</a></td>
+          </tr>
+          <tr>
+            <td>BISE Rawalpindi</td>
+            <td><a href="https://www.biserawalpindi.edu.pk" target="_blank" rel="noopener">www.biserawalpindi.edu.pk</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <p class="note">
+      <strong>Important:</strong> Always verify the latest requirements on your board's official website before submitting admission forms. Requirements may change between academic sessions.
+    </p>
+
+    <footer>
+      Photo Format &amp; Resolution Reference Guide — BISE Pakistan Admission | For educational reference only
+    </footer>
+  </article>
+</body>
+</html>
